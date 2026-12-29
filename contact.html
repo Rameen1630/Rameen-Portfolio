@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | Rameen Junaid</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body id="top">
+
+    <!-- Header Section -->
+    <header class="site-header">
+  <div class="header-inner">
+    <a class="brand-lockup" href="index.html" aria-label="RJ Rameen Junaid home">
+      <span class="brand-mark">RJ</span><span class="brand-name">Rameen Junaid</span>
+    </a>
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="index.html"><img class="nav-icon" src="Assets/Icons/Home.jpeg" alt="">Home</a>
+      <a href="about.html"><img class="nav-icon" src="Assets/Icons/About-me.jpeg" alt="">About</a>
+      <a href="education.html"><img class="nav-icon" src="Assets/Icons/Education.jpeg" alt="">Education</a>
+      <a href="roadmap.html"><img class="nav-icon" src="Assets/Icons/Roadmap.jpeg" alt="">Career Roadmap</a>
+      <a href="projects.html"><img class="nav-icon" src="Assets/Icons/Projects.jpeg" alt="">Projects</a>
+      <a href="contact.html"><img class="nav-icon" src="Assets/Icons/Contact.jpeg" alt="">Contact</a>
+    </nav>
+  </div>
+</header>
+
+    <!-- Main Content -->
+    <main>
+
+        <section class="container page-section">
+            <a class="btn back-button history-back" href="index.html" data-back-fallback="index.html">← Back</a>
+
+            <h1>Contact Me</h1>
+
+            <p>
+                For academic, project, or professional inquiries,
+                you can reach me using the details below.
+            </p>
+
+            <!-- Contact Information Cards -->
+            <div class="grid contact-cards">
+
+                <!-- Email Card -->
+                <article class="card">
+
+                    <h3 class="icon-heading">
+
+                        <img
+                            class="heading-icon"
+                            src="Assets/Icons/Contact.jpeg"
+                            alt=""
+                        >
+
+                        Email
+
+                    </h3>
+
+                    <p>rameenjunaid31@gmail.com</p>
+
+                    <a
+                        class="text-link"
+                        href="mailto:rameenjunaid31@gmail.com"
+                    >
+                        Send Email
+                    </a>
+
+                </article>
+
+                <!-- Phone Card -->
+                <article class="card">
+                    <h3 class="icon-heading"><img class="heading-icon" src="Assets/Icons/phone.jpeg" alt=""> Phone</h3>
+                    <p><a href="tel:+923134788282"><img class="country-flag" src="Assets/Icons/pakistan-flag.png" alt="Pakistan flag">+92 313 4788282</a></p>
+                </article>
+
+                <!-- GitHub Card -->
+                <article class="card">
+
+                    <h3 class="icon-heading">
+
+                        <img
+                            class="heading-icon"
+                            src="Assets/Icons/Github.jpeg"
+                            alt=""
+                        >
+
+                        GitHub
+
+                    </h3>
+
+                    <p>Explore my coding projects.</p>
+
+                    <a
+                        class="text-link"
+                        href="https://github.com/Rameen1630"
+                        target="_blank"
+                        rel="noopener"
+                    >
+                        Visit GitHub
+                    </a>
+
+                </article>
+
+            </div>
+
+            <!-- Contact Form -->
+            <h2>Send a Message</h2>
+
+            <form
+                class="form contact-form"
+                action="https://formsubmit.co/rameenjunaid31@gmail.com"
+                method="POST"
+            >
+
+                <!-- Name Field -->
+                <input
+                    type="text"
+                    name="name"
+                    placeholder="Your name"
+                    required
+                >
+
+                <!-- Email Field -->
+                <input
+                    type="email"
+                    name="email"
+                    placeholder="Your email"
+                    required
+                >
+
+                <!-- Subject Field -->
+                <input
+                    type="text"
+                    name="subject"
+                    placeholder="Subject"
+                    required
+                >
+
+                <!-- Phone Number Fields -->
+                <div class="phone-fields">
+
+                    <select
+                        name="country_code"
+                        aria-label="Select country code"
+                        required
+                    >
+
+                        <option value="+92" selected>
+                            🇵🇰 Pakistan (+92)
+                        </option>
+
+                        <option value="+1">
+                            🇺🇸 🇨🇦 United States / Canada (+1)
+                        </option>
+
+                        <option value="+44">
+                            🇬🇧 United Kingdom (+44)
+                        </option>
+
+                        <option value="+971">
+                            🇦🇪 United Arab Emirates (+971)
+                        </option>
+
+                    </select>
+
+                    <input
+                        type="tel"
+                        name="phone_number"
+                        placeholder="Your phone number"
+                        inputmode="tel"
+                        required
+                    >
+
+                </div>
+
+                <!-- Message Field -->
+                <textarea
+                    name="message"
+                    placeholder="Your message"
+                    required
+                ></textarea>
+
+                <!-- Hidden Subject -->
+                <input
+                    type="hidden"
+                    name="_subject"
+                    value="New portfolio contact message"
+                >
+
+                <!-- Submit Button -->
+                <button class="btn" type="submit">
+                    Submit Message
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+  <div class="footer-inner">
+    <div><strong>Rameen Junaid</strong><p>Aspiring Cybersecurity Engineer · BS Computer Science</p><p>University of Management and Technology (UMT), Lahore</p></div>
+    <div class="footer-links"><a href="mailto:rameenjunaid31@gmail.com">Email</a><a href="https://github.com/Rameen1630" target="_blank" rel="noopener">GitHub</a><a href="#top">Back to top ↑</a></div>
+  </div>
+  <p class="copyright">© <span data-current-year>2026</span> Rameen Junaid. All rights reserved.</p>
+</footer>
+
+</body>
+
+</html>
